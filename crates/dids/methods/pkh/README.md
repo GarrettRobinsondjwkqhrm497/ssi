@@ -8,3 +8,5 @@ Rust implementation of the `did:pkh` [DID Method][], based on the [ssi][] librar
 
 [DID Method]: https://www.w3.org/TR/did-core/#methods
 [ssi]: https://github.com/spruceid/ssi/
+
+<!-- Auto-update: 2025-10-06T20:17:16.570214 -->
